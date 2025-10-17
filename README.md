@@ -284,6 +284,8 @@ Projects that are using ZK-technology.
 * [Mina](https://minaprotocol.com) - layer one protocol designed to deliver on the original promise of blockchain — true decentralization, scale and security.
 * [Ziesha Network](https://ziesha.network/) - layer-1 cryptocurrency which uses Zero Knowledge proofs as the back-end of its smart-contracts, focusing on a more scalable (Yet maintainable) blockchain by compressing transactions through zkRollup-like circuits.
 * [Dusk Network](https://dusk.network) - layer-1 blockchain protocol capable of powering privacy-preserving smart contracts that satisfy business compliance criteria.
+* [Shady Labs](https://github.com/shadylabdev/shady-labs) — Privacy layer for Solana enabling stealth transactions, client-side encryption, and zk-Gate access.
+
 
 #### Layer 2
 * [Coingecko](https://www.coingecko.com/en/categories/zero-knowledge-zk?) - list of top Zero Knowledge Coins by Coingecko.
